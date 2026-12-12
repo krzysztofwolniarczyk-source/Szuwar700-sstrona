@@ -1,0 +1,157 @@
+/* dodatki 12.2026: rozwijane menu „Dla kogo”, grupy odbiorców, strona dla projektantów, formularz „Kim jesteś?” */
+
+/* ---------- menu z rozwijanym „Dla kogo” ---------- */
+.nav .dd{position:relative;display:flex;align-items:center}
+.nav .dd > a::before{content:"";display:inline-block;width:6px;height:6px;margin-right:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.7}
+.nav .dd-menu{position:absolute;left:-14px;top:100%;min-width:268px;list-style:none;margin:0;padding:8px;background:var(--karta);border:1px solid var(--linia);border-radius:var(--r);box-shadow:0 14px 30px rgba(21,21,26,.12);display:none;z-index:70}
+.nav .dd::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
+.nav .dd:hover .dd-menu,.nav .dd:focus-within .dd-menu{display:block}
+.nav .dd-menu a{display:block;padding:10px 12px;font-weight:600;white-space:normal}
+.nav .dd-menu a::after{display:none}
+.nav .dd-menu a:hover{background:var(--wymiar-tlo);color:var(--atrament)}
+.nav a[aria-current="page"]{color:var(--atrament)}
+.menu-mobile .podmenu{display:grid;border-bottom:1px solid var(--linia);padding-bottom:6px}
+.menu-mobile .podmenu > span{font:700 .78rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--wymiar);padding:16px 0 4px}
+.menu-mobile .podmenu a{font-family:var(--sans);font-size:1.12rem;font-weight:600;padding:12px 0 12px 16px;border-bottom:0;border-left:2px solid var(--linia)}
+
+/* ---------- grupy odbiorców na stronie głównej ---------- */
+.grupy{background:var(--papier)}
+.grupy-karty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.gr-karta{display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px)}
+.gr-karta .nr{font:700 .8rem var(--mono);letter-spacing:.1em;color:var(--wymiar)}
+.gr-karta h3{font-size:clamp(1.2rem,1.9vw,1.45rem);line-height:1.2}
+.gr-karta ul{list-style:none;display:grid;gap:7px;color:var(--grafit);font-size:.97rem}
+.gr-karta li{padding-left:18px;position:relative}
+.gr-karta li::before{content:"";position:absolute;left:0;top:.7em;width:9px;height:1px;background:var(--wymiar)}
+.gr-karta .btn{margin-top:auto;align-self:flex-start}
+.gr-karta .gr-wiodaca{border-top:3px solid var(--wymiar)}
+.gr-karta.gr-projektant{border-top:3px solid var(--wymiar)}
+.gr-karta.gr-glowna{border-top:3px solid var(--atrament)}
+.gr-firmy{margin-top:18px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(18px,3vw,40px);align-items:center;padding:clamp(20px,2.6vw,28px)}
+.gr-firmy h3{font-size:1.2rem}
+.gr-firmy ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;color:var(--grafit);font-size:.97rem}
+.gr-firmy li{padding-left:18px;position:relative}
+.gr-firmy li::before{content:"";position:absolute;left:0;top:.7em;width:9px;height:1px;background:var(--wymiar)}
+.gr-diy{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding:16px 20px;border:1px solid var(--linia);border-radius:var(--r);background:transparent;color:var(--grafit)}
+.gr-diy p{margin:0;max-width:640px;font-size:.97rem}
+.gr-diy p b{color:var(--atrament);font-family:var(--disp);font-size:1.05rem}
+.gr-diy a.line{color:var(--wymiar);font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:980px){.grupy-karty{grid-template-columns:1fr}.gr-firmy{grid-template-columns:1fr}}
+@media (max-width:560px){.gr-firmy ul{grid-template-columns:1fr}.gr-karta .btn{align-self:stretch;justify-content:center}}
+
+/* ---------- strona dla projektantów ---------- */
+.prh .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+.prh h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.1;margin-top:12px;text-wrap:balance}
+.prh .opis{margin-top:20px;color:var(--grafit);font-size:1.08rem;max-width:560px}
+.prh .opis + .opis{margin-top:12px}
+.prh .hero-cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.wyroznik{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin-top:28px;padding-top:20px;border-top:1px solid var(--linia);font-size:.95rem;color:var(--grafit)}
+.wyroznik li{padding-left:18px;position:relative}
+.wyroznik li::before{content:"";position:absolute;left:0;top:.72em;width:9px;height:1px;background:var(--wymiar)}
+.prh-obraz{position:relative;margin:0}
+.prh-obraz img{width:100%;height:auto;border:1px solid var(--linia);border-radius:var(--r);display:block;aspect-ratio:4/3;object-fit:cover;background:var(--biurko)}
+.prh-obraz figcaption{margin-top:10px;font:600 .8rem var(--mono);letter-spacing:.04em;color:var(--grafit)}
+.prh-obraz .dim{position:absolute;left:6%;right:6%;bottom:56px;height:1px;background:rgba(255,255,255,.9);box-shadow:0 0 0 1px rgba(0,0,0,.18)}
+.prh-obraz .dim::before,.prh-obraz .dim::after{content:"";position:absolute;top:-5px;width:1px;height:11px;background:rgba(255,255,255,.9);box-shadow:0 0 0 1px rgba(0,0,0,.18)}
+.prh-obraz .dim::before{left:0}.prh-obraz .dim::after{right:0}
+
+.problemy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;list-style:none}
+.problemy li{padding:18px 20px;border:1px solid var(--linia);border-left:3px solid var(--linia-2);border-radius:var(--r);background:var(--karta);color:var(--grafit);font-size:.98rem}
+.rozwiazanie{margin-top:28px;padding:clamp(20px,3vw,30px);border-left:3px solid var(--wymiar);background:var(--wymiar-tlo);border-radius:0 var(--r) var(--r) 0;font-family:var(--disp);font-size:clamp(1.05rem,1.8vw,1.28rem);line-height:1.45;color:var(--atrament)}
+
+.uslugi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}
+.usluga{padding:clamp(20px,2.4vw,26px)}
+.usluga .nr{font:700 .8rem var(--mono);letter-spacing:.1em;color:var(--wymiar)}
+.usluga h3{font-size:1.12rem;margin-top:8px}
+.usluga p{margin-top:8px;color:var(--grafit);font-size:.97rem}
+.zam-info{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 14px}
+.zam-info span{font:700 .78rem var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:7px 11px;background:var(--wymiar-tlo);color:var(--atrament);border-radius:2px}
+
+.budzet{background:var(--biurko)}
+.warianty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.wariant{padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:10px}
+.wariant .poz{font:700 .78rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--wymiar)}
+.wariant h3{font-size:1.3rem}
+.wariant ul{list-style:none;display:grid;gap:8px;color:var(--grafit);font-size:.97rem;margin-top:4px}
+.wariant li{padding-left:18px;position:relative}
+.wariant li::before{content:"";position:absolute;left:0;top:.7em;width:9px;height:1px;background:var(--wymiar)}
+.wariant.srodek{border-top:3px solid var(--wymiar)}
+.budzet .budzet-nota,.proces-uwaga{max-width:none}
+.budzet-nota{margin-top:20px;padding:16px 18px;border:1px dashed var(--linia-2);border-radius:var(--r);color:var(--grafit);font-size:.97rem;background:var(--karta)}
+.budzet-nota b{color:var(--atrament)}
+.sekcja-cta{margin-top:26px}
+
+.kroki.kroki-5{grid-template-columns:repeat(5,1fr)}
+.kroki-5 .krok{padding:22px 20px}
+.wl{background:var(--atrament);color:var(--papier)}
+.wl .etyk{color:#9DB4F3}
+.wl h2{font-size:clamp(1.8rem,3.6vw,2.7rem);margin-top:12px;color:var(--papier)}
+.wl .wl-lead{margin-top:16px;color:color-mix(in srgb,var(--papier) 76%,transparent);font-size:1.08rem;max-width:620px}
+.wl-lista{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:34px}
+.wl-lista li{padding:14px 16px;border:1px solid color-mix(in srgb,var(--papier) 20%,transparent);border-radius:var(--r);color:color-mix(in srgb,var(--papier) 88%,transparent);display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:.98rem}
+.wl-lista li::before{content:"";width:9px;height:9px;margin-top:.55em;border-right:2px solid #9DB4F3;border-bottom:2px solid #9DB4F3;transform:rotate(-45deg) translate(-2px,-2px) scale(.8)}
+.wl-kontrola{margin-top:24px;font-family:var(--disp);font-size:1.15rem;color:var(--papier);max-width:640px}
+.wl a{color:var(--papier)}
+
+.modele{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.model{padding:clamp(22px,2.6vw,30px)}
+.model .nr{font:700 .8rem var(--mono);letter-spacing:.1em;color:var(--wymiar)}
+.model h3{font-size:1.18rem;margin-top:8px}
+.model p{margin-top:10px;color:var(--grafit);font-size:.98rem}
+
+.wycena{background:var(--biurko)}
+.wycena .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,4vw,56px);align-items:center}
+.wycena h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-top:12px}
+.wycena p{margin-top:14px;color:var(--grafit);font-size:1.05rem;max-width:640px}
+
+/* ---------- formularz „Kim jesteś?” ---------- */
+.kform{margin-top:34px;padding:clamp(22px,3vw,34px);display:grid;gap:18px;max-width:760px}
+.kform h3{font-size:1.25rem}
+.kform label,.kform legend{font:700 .86rem var(--sans);color:var(--atrament);display:block;margin-bottom:6px}
+.kform select,.kform input[type=text],.kform textarea{width:100%;font:inherit;font-size:1rem;color:var(--atrament);background:var(--karta);border:1px solid var(--linia-2);border-radius:var(--r);padding:12px 14px;min-height:46px}
+.kform textarea{min-height:112px;resize:vertical}
+.kform select:focus,.kform input:focus,.kform textarea:focus{outline:2px solid var(--wymiar);outline-offset:1px;border-color:var(--wymiar)}
+.kform fieldset{border:0;padding:0;margin:0;min-width:0}
+.kform fieldset[hidden]{display:none}
+.kform .uslugi-wybor{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.kform .uslugi-wybor label{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:.96rem;margin:0;min-height:40px;padding:6px 0;cursor:pointer}
+.kform input[type=checkbox]{width:20px;height:20px;margin-top:1px;accent-color:var(--wymiar);flex:none}
+.kform .opc{font-weight:500;color:var(--grafit)}
+.kform .przyciski{display:flex;flex-wrap:wrap;gap:12px}
+.kform .przyciski .btn{flex:1 1 200px;justify-content:center}
+.kform .k-nota{font-size:.88rem;color:var(--grafit)}
+.kform .k-blad{color:#9A2B1F;font-weight:700;font-size:.92rem;min-height:1.2em}
+.pilot .kform{background:var(--karta);color:var(--atrament)}
+.pilot .kform .k-nota{color:var(--grafit)}
+@media (max-width:980px){
+  .prh .wrap{grid-template-columns:1fr}
+  .problemy,.uslugi,.warianty,.modele{grid-template-columns:1fr 1fr}
+  .kroki.kroki-5{grid-template-columns:repeat(2,1fr)}
+  .kroki-5 .krok:nth-child(5){border-left:0}
+  .wycena .wrap{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .problemy,.uslugi,.warianty,.modele,.wl-lista,.wyroznik,.kform .uslugi-wybor{grid-template-columns:1fr}
+  .kroki.kroki-5{grid-template-columns:1fr}
+  .prh .hero-cta .btn{flex:1 1 100%;justify-content:center}
+}
+
+.rozwiazanie,.budzet-nota,.wl-kontrola,.uwaga{max-width:none}
+.pilot .kform .przyciski .btn{margin-top:0}
+
+/* kontrast w ciemnych sekcjach (akcent #2452C4 na #15151A miał 2,67:1) */
+.pilot .etyk,.pilot h2 em,.pilot ol li::before,.wl .etyk{color:#9DBAFF}
+.pilot .etyk::before{background:#9DBAFF}
+.pasek.ukryty{display:none!important}
+#kform{scroll-margin-top:96px}
+.btn-przygotuj{margin-top:26px;margin-left:10px}
+.prh-obraz figcaption a{color:var(--wymiar);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.btn-przygotuj{margin-left:0;margin-top:12px}}
+
+.odpowiedzialnosc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.odpowiedzialnosc > div{padding:18px 20px;border:1px solid var(--linia);border-top:3px solid var(--wymiar);border-radius:var(--r);background:var(--karta)}
+.odpowiedzialnosc h3{font-size:1.05rem}
+.odpowiedzialnosc ul{list-style:none;display:grid;gap:7px;margin-top:10px;color:var(--grafit);font-size:.96rem}
+.odpowiedzialnosc li{padding-left:18px;position:relative}
+.odpowiedzialnosc li::before{content:"";position:absolute;left:0;top:.7em;width:9px;height:1px;background:var(--wymiar)}
+@media (max-width:900px){.odpowiedzialnosc{grid-template-columns:1fr}}

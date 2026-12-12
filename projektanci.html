@@ -3,21 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Projekt techniczny mebli dla projektantów i architektów | Wyceniarz</title>
-<meta name="description" content="Projekt techniczny mebli, uwagi konstrukcyjne, zestawienia formatek i okuć oraz wizualizacje dla projektantów wnętrz i architektów. Stolarz z 20-letnim doświadczeniem. Wycena indywidualna.">
+<title>Dokumentacja meblowa dla projektantów | Wyceniarz</title>
+<meta name="description" content="Wsparcie technologiczne dla projektantów wnętrz. Wyceny mebli, weryfikacja projektów, rysunki techniczne i dokumentacja dla wykonawców pod Twoją marką.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#F7F5F0">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Wyceniarz. Zaplecze stolarni">
-<meta property="og:title" content="Projekt techniczny mebli dla projektantów i architektów | Wyceniarz">
-<meta property="og:description" content="Projekt techniczny mebli, zestawienia i wizualizacje z Twojego projektu. Stolarz z 20-letnim doświadczeniem; projekt zostaje Twój.">
+<meta property="og:title" content="Dokumentacja meblowa dla projektantów | Wyceniarz">
+<meta property="og:description" content="Wsparcie technologiczne dla projektantów wnętrz: wycena zabudów, weryfikacja wykonalności, rysunki techniczne i dokumentacja dla wykonawców pod Twoją marką.">
 <meta property="og:url" content="https://wyceniarz.pl/projektanci">
 <link rel="canonical" href="https://wyceniarz.pl/projektanci">
 <meta property="og:image" content="https://wyceniarz.pl/og-image.jpg?v=3">
 <meta name="twitter:card" content="summary_large_image">
 
+<link rel="stylesheet" href="dodatki.css?v=3">
 <link rel="icon" href="logo/wyceniarz-logo-czarne.svg" type="image/svg+xml">
 <link rel="icon" href="logo/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="logo/apple-touch-icon.png">
@@ -690,7 +691,7 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
 </style>
 </head>
 
-<body>
+<body data-oferta-projektanci>
 <a class="skip" href="#tresc">Przejdź do treści</a>
 
 <header class="naglowek" id="naglowek">
@@ -701,13 +702,22 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
     </a>
 
     <nav class="nav" aria-label="Menu główne">
-      <a href="#projektanci">Dla projektantów</a>
-      <a href="#architekci">Dla architektów</a>
-      <a href="#polecenia">Polecenia</a>
-      <a href="#realizacje">Przykład</a>
-      <a href="#pytania">Pytania</a>
+      <a href="./#pakiet">Oferta</a>
+      <div class="dd">
+        <a href="./#grupy" aria-haspopup="true">Dla kogo</a>
+        <ul class="dd-menu">
+          <li><a href="./#dla-kogo">Dla stolarni</a></li>
+          <li><a href="projektanci.html" aria-current="page">Dla projektantów wnętrz</a></li>
+          <li><a href="monterzy.html">Dla monterów</a></li>
+          <li><a href="./#firmy">Dla firm i partnerów</a></li>
+          <li><a href="majsterkowicze.html">Dla majsterkowiczów</a></li>
+        </ul>
+      </div>
+      <a href="#proces">Jak to działa</a>
+      <a href="realizacje.html">Realizacje</a>
+      <a href="#wycena">Wycena</a>
+      <a href="#pytania">FAQ</a>
       <a href="#kontakt">Kontakt</a>
-      <a href="./">Dla stolarni</a>
     </nav>
 
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Otwórz menu">
@@ -717,147 +727,284 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
 </header>
 
 <nav class="menu-mobile" id="menu-mobile" aria-label="Menu mobilne">
-  <a href="#projektanci">Dla projektantów</a>
-  <a href="#architekci">Dla architektów</a>
-  <a href="#polecenia">Polecenia</a>
-  <a href="#realizacje">Przykład</a>
-  <a href="#pytania">Pytania</a>
+  <a href="./#pakiet">Oferta</a>
+  <div class="podmenu"><span>Dla kogo</span>
+    <a href="./#dla-kogo">Dla stolarni</a>
+    <a href="projektanci.html" aria-current="page">Dla projektantów wnętrz</a>
+    <a href="monterzy.html">Dla monterów</a>
+    <a href="./#firmy">Dla firm i partnerów</a>
+    <a href="majsterkowicze.html">Dla majsterkowiczów</a>
+  </div>
+  <a href="#proces">Jak to działa</a>
+  <a href="realizacje.html">Realizacje</a>
+  <a href="#wycena">Wycena</a>
+  <a href="#pytania">FAQ</a>
   <a href="#kontakt">Kontakt</a>
-  <a href="./">Masz stolarnię? Oferta dla stolarni</a>
-  <a class="btn btn-main" href="https://wa.me/48510864253?text=Dzie%C5%84%20dobry%2C%20jestem%20projektantem%2Farchitektem%20i%20chc%C4%99%20zapyta%C4%87%20o%20wsp%C3%B3%C5%82prac%C4%99." target="_blank" rel="noopener">Prześlij projekt na WhatsApp</a>
+  <a class="btn btn-main" data-ev="designer_cta_click" href="#kform">Wyślij projekt do konsultacji</a>
 </nav>
 
 <main id="tresc">
 
-<section class="pr-hero" id="gora">
+<!-- ===== 1. PIERWSZY EKRAN ===== -->
+<section class="prh" id="gora">
   <div class="wrap">
-    <div class="sek-naglowek rise">
-      <span class="etyk">Dla projektantów wnętrz i architektów</span>
-      <div class="wymiar lewa"><span>Projekt techniczny · zestawienia · wizualizacje</span></div>
-      <h1 class="pr-h1">Meble z Twojego projektu, przygotowane tak, żeby stolarnia mogła je zrobić</h1>
-      <p>Jestem stolarzem, od 20 lat w meblach na wymiar. Współprowadziłem stolarnię K&amp;B pod Olsztynem i montowałem meble w hotelach, sklepach i showroomach dla zagranicznych kontrahentów. Projekt zostaje Twój: nie kontaktuję się z Twoimi klientami i nie biorę prowizji od stolarni.</p>
+    <div class="rise">
+      <span class="etyk">Zewnętrzne zaplecze technologiczne dla pracowni wnętrz</span>
+      <h1>Ty projektujesz wnętrza. Ja dbam o to, żeby meble dało się wykonać.</h1>
+      <p class="opis">Pomagam projektantom i architektom wnętrz sprawdzać wykonalność zabudów meblowych, oszacować koszty realizacji oraz przygotować dokumentację techniczną dla wykonawców.</p>
+      <p class="opis">Łączę doświadczenie praktykującego stolarza z wiedzą projektową i technologiczną.</p>
       <div class="hero-cta">
-        <a class="btn btn-main" href="https://wa.me/48510864253?text=Dzie%C5%84%20dobry%2C%20jestem%20projektantem%2Farchitektem%20i%20chc%C4%99%20zapyta%C4%87%20o%20wsp%C3%B3%C5%82prac%C4%99." target="_blank" rel="noopener">Prześlij projekt</a>
+        <a class="btn btn-main" href="#kform" data-ev="designer_consultation_click">Wyślij projekt do konsultacji</a>
+        <a class="btn btn-ghost" href="#zakres" data-ev="designer_cta_click">Zobacz zakres współpracy</a>
       </div>
-      <p class="pr-nota">Cenę i termin poznasz, zanim cokolwiek zlecisz. Wolisz telefon albo e-mail? <a href="#kontakt">Kontakt</a></p>
-    </div>
-    <div class="pr-wybor rise">
-      <a class="karta pr-karta" href="#projektanci"><span class="etyk">Projektuję wnętrza</span><strong>Techniczna pomoc w konstrukcji mebli</strong><span>Z Twojej koncepcji robię projekt techniczny: wymiary, przekroje, okucia, uwagi konstrukcyjne i wizualizację.</span><em>Zobacz zakres →</em></a>
-      <a class="karta pr-karta" href="#architekci"><span class="etyk">Jestem architektem</span><strong>Rozpiska usług</strong><span>Znasz konstrukcję mebli — dostajesz to, czego potrzebujesz: zestawienia, rozpisy, rysunki wykonawcze, wizualizacje.</span><em>Zobacz zakres →</em></a>
-    </div>
-  </div>
-</section>
-
-<section id="projektanci">
-  <div class="wrap">
-    <div class="sek-naglowek rise">
-      <span class="etyk">Dla projektantów wnętrz</span>
-      <div class="wymiar lewa"><span>Twoja koncepcja · moja konstrukcja</span></div>
-      <h2>Techniczna pomoc w konstrukcji mebli</h2>
-      <p>Twoja wizualizacja się podoba, a potem stolarz pyta o głębokość korpusu, liczbę zawiasów, łączenie blatu i wniesienie na trzecie piętro. Te pytania biorę na siebie.</p>
-    </div>
-    <div class="bloki-pr">
-      <article class="karta rise"><span class="nr">01</span><h3>Projekt techniczny</h3><p>Rysunki z wymiarami każdego frontu i korpusu, rzut, widoki ścian, przekroje i detale.</p></article>
-      <article class="karta rise"><span class="nr">02</span><h3>Konstrukcja i okucia</h3><p>Dobór okuć (Blum, Hettich, Peka, GTV) i materiałów (laminat, MDF lakier, fornir, akryl) z numerami z katalogów.</p></article>
-      <article class="karta rise"><span class="nr">03</span><h3>Uwagi z montażu</h3><p>Podział na moduły, wzmocnienia, zapasy na montaż, wniesienie — to, czego nie widać na wizualizacji.</p></article>
-      <article class="karta rise"><span class="nr">04</span><h3>Wizualizacja z tego samego modelu</h3><p>To, co widzi Twój klient, zgadza się z tym, co dostaje stolarnia.</p></article>
-    </div>
-    <ol class="kroki rise">
-      <li class="krok"><b>01</b><h3>Wysyłasz projekt</h3><p>Koncepcję, rzuty, wizualizacje, notatki — w formacie, w którym pracujesz.</p><span class="czas">PDF, DWG/DXF, SketchUp, szkic</span></li>
-      <li class="krok"><b>02</b><h3>Dopytuję i proponuję</h3><p>Lista pytań i rozwiązań konstrukcyjnych do Twojej akceptacji.</p><span class="czas">zwykle w 1–2 dni robocze</span></li>
-      <li class="krok"><b>03</b><h3>Dostajesz dokumentację</h3><p>Projekt techniczny i wizualizacja w PDF, gotowe do przekazania stolarni.</p><span class="czas">2 rundy poprawek w cenie</span></li>
-      <li class="krok"><b>04</b><h3>Stolarnia wycenia</h3><p>Z kompletnej dokumentacji szybciej i dokładniej. Ceny mebli podaje stolarnia, nie ja.</p><span class="czas">projekt zostaje Twój</span></li>
-    </ol>
-    <p class="uwaga rise"><svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
-      <span><b>Każdy projekt wyceniam indywidualnie</b> — po obejrzeniu dokumentacji. Cenę i termin znasz, zanim cokolwiek zlecisz, więc decydujesz bez ryzyka.</span></p>
-  </div>
-</section>
-
-<section id="architekci">
-  <div class="wrap">
-    <div class="sek-naglowek rise">
-      <span class="etyk">Dla architektów</span>
-      <div class="wymiar lewa"><span>Rozpiska usług · wycena indywidualna</span></div>
-      <h2>Rozpiska usług</h2>
-      <p>Znasz konstrukcję mebli, więc krótko: z Twojej dokumentacji przygotuję to, czego potrzebuje produkcja i stolarnia.</p>
-    </div>
-    <ul class="pr-lista rise">
-      <li><b>Zestawienie formatek i okuć</b> z Twojej dokumentacji: wymiary, ilości, okleiny, usłojenie, okucia z numerami.</li>
-      <li><b>Rozpis do hurtowni</b> z kodami dekorów i okleinami oraz pliki z rozkroju — w formacie wskazanej hurtowni.</li>
-      <li><b>Rysunki wykonawcze</b> z Twojej koncepcji: widoki, przekroje, detale.</li>
-      <li><b>Wizualizacje</b> i lot kamery z tego samego modelu.</li>
-      <li><b>Pliki:</b> PDF, a zestawienia także jako CSV/XML.</li>
-    </ul>
-    <p class="cennik-nota rise"><b>Wycena indywidualna:</b> po obejrzeniu dokumentacji podaję cenę i termin, zanim zaczniemy. Dokumentację przyjmuję w PDF, DWG/DXF albo SketchUp — napisz, w czym pracujesz. Ceny mebli podaje stolarnia; moje zestawienia pozwalają jej policzyć je szybko i dokładnie.</p>
-  </div>
-</section>
-
-<section class="pr-polecenia" id="polecenia">
-  <div class="wrap">
-    <div class="pr-pol rise">
-      <div>
-        <span class="etyk">Polecenia</span>
-        <h2>Dobra współpraca najczęściej zaczyna się od polecenia</h2>
-        <p>Jeśli pracuje Ci się ze mną dobrze, pewnie znasz kogoś, komu też się przyda: projektantkę z Twojego biura, architekta, z którym dzielisz projekty, znajomą z branży.</p>
-        <p><b>Za każde polecenie, które zamieni się we współpracę, oboje dostajecie rabat</b> — Ty na swoje najbliższe zlecenie, a osoba z polecenia na pierwsze. Bez kodów i formularzy: wystarczy, że powoła się na Ciebie.</p>
-      </div>
-      <ul class="pr-pol-lista">
-        <li><b>Ty</b><span>rabat na najbliższe zlecenie za każde udane polecenie — rabaty się sumują</span></li>
-        <li><b>Osoba z polecenia</b><span>rabat na pierwsze zlecenie i ten sam standard dokumentacji, który znasz</span></li>
-        <li><b>Pierwszeństwo</b><span>pracuję sam, więc przyjmuję tyle projektów, żeby dotrzymywać terminów — polecenia mają u mnie pierwszeństwo</span></li>
+      <ul class="wyroznik" aria-label="Zasady współpracy">
+        <li>Praktyczne doświadczenie stolarskie</li>
+        <li>Współpraca pod Twoją marką</li>
+        <li>Poufność projektów</li>
+        <li>Możliwość stałej współpracy</li>
+        <li>Swoboda wyboru wykonawcy</li>
       </ul>
     </div>
+    <figure class="prh-obraz rise">
+      <img src="realizacje/kuchnia-klasyka-render-01.jpg" alt="Wizualizacja białej kuchni w stylu nowoczesnej klasyki ze słupkami do sufitu i półwyspem" width="800" height="600" fetchpriority="high">
+      <span class="dim" aria-hidden="true"></span>
+      <figcaption>Wizualizacja z realizacji stolarni K&amp;B. <a href="#przyklad">Zobacz cały przykład: wizualizacja, rysunki, montaż →</a></figcaption>
+    </figure>
   </div>
 </section>
 
-<section id="realizacje">
+<!-- ===== 2. PROBLEMY ===== -->
+<section id="problemy">
   <div class="wrap">
     <div class="sek-naglowek rise">
-      <span class="etyk">Przykład</span>
-      <div class="wymiar lewa"><span>Jedna kuchnia · od wizualizacji do montażu</span></div>
-      <h2>Wizualizacja, rysunki wykonawcze i ta sama kuchnia po montażu</h2>
-      <p>Realizacja stolarni K&amp;B. Kliknij, żeby powiększyć.</p>
+      <span class="etyk">Z praktyki pracowni</span>
+      <h2>Dobry projekt wnętrza powinien działać również w praktyce.</h2>
     </div>
-    <div class="om rise">
+    <ul class="problemy rise">
+      <li>Inwestor zaakceptował wizualizację, ale koszt wykonania mebli przekracza jego budżet.</li>
+      <li>Stolarz zgłasza problemy konstrukcyjne dopiero na etapie realizacji, a projekt trzeba zmieniać.</li>
+      <li>Brakuje szczegółowej dokumentacji, więc wykonawca inaczej interpretuje założenia projektowe.</li>
+      <li>Ustalenia techniczne pochłaniają projektantowi wiele godzin.</li>
+    </ul>
+    <p class="rozwiazanie rise">Możesz skonsultować projekt z praktykującym stolarzem jeszcze przed jego ostatecznym zatwierdzeniem przez inwestora. Wspólnie sprawdzimy konstrukcję, materiały, okucia i założenia kosztowe.</p>
+  </div>
+</section>
+
+<!-- ===== 3. ZAKRES USŁUG ===== -->
+<section id="zakres">
+  <div class="wrap">
+    <div class="sek-naglowek rise">
+      <span class="etyk">Zakres współpracy</span>
+      <div class="wymiar lewa"><span>Konsultacje · wycena · dokumentacja</span></div>
+      <h2>Techniczne wsparcie na każdym etapie projektu</h2>
+      <p>Dokumentacja techniczna mebli dla projektantów i zewnętrzny technolog meblowy w jednym miejscu — od pierwszej konsultacji po przygotowanie mebli do produkcji.</p>
+    </div>
+    <div class="uslugi">
+      <article class="karta usluga rise"><span class="nr">01</span><h3>Konsultacje technologiczne</h3><p>Weryfikacja zaproponowanych rozwiązań pod względem możliwości wykonania, konstrukcji, montażu i funkcjonalności.</p></article>
+      <article class="karta usluga rise"><span class="nr">02</span><h3>Wycena koncepcyjna mebli</h3><p>Orientacyjne oszacowanie kosztów zabudowy na podstawie projektu, wymiarów i przyjętych założeń materiałowych.</p></article>
+      <article class="karta usluga rise"><span class="nr">03</span><h3>Optymalizacja kosztów</h3><p>Propozycje alternatywnych materiałów, okuć i rozwiązań konstrukcyjnych z uwzględnieniem założeń estetycznych projektu.</p></article>
+      <article class="karta usluga rise"><span class="nr">04</span><h3>Dokumentacja techniczna</h3><p>Rysunki techniczne mebli: wymiary, przekroje, podziały i szczegóły potrzebne do prawidłowej interpretacji projektu przez wykonawcę.</p></article>
+      <article class="karta usluga rise"><span class="nr">05</span><h3>Dobór materiałów i okuć</h3><p>Wsparcie w wyborze rozwiązań odpowiednich do funkcji, konstrukcji oraz budżetu inwestycji.</p></article>
+      <article class="karta usluga rise"><span class="nr">06</span><h3>Przygotowanie do produkcji</h3><p>Po uzgodnieniu technologii wykonawcy oraz zatwierdzeniu pomiarów możliwość przygotowania zestawień formatek, okuć i dokumentacji produkcyjnej.</p></article>
+    </div>
+    <div class="zam-info rise" aria-label="Sposób zamawiania">
+      <span>Pojedyncza usługa</span><span>Kompleksowe opracowanie zabudów mieszkania lub domu</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. BUDŻET INWESTORA ===== -->
+<section class="budzet" id="budzet">
+  <div class="wrap">
+    <div class="sek-naglowek rise" style="max-width:760px">
+      <span class="etyk">Budżet inwestora</span>
+      <div class="wymiar lewa"><span>Trzy warianty tej samej zabudowy</span></div>
+      <h2>Zaprojektuj wnętrze, które mieści się również w budżecie inwestora.</h2>
+      <p>Jeszcze przed ostatecznym zatwierdzeniem projektu możesz sprawdzić orientacyjny koszt wykonania zabudów meblowych i porównać różne rozwiązania materiałowe.</p>
+      <p>Dzięki temu łatwiej przeprowadzić rozmowę z inwestorem, świadomie dobrać wyposażenie i ograniczyć ryzyko kosztownych zmian na późniejszym etapie.</p>
+    </div>
+    <div class="warianty">
+      <article class="karta wariant rise">
+        <span class="poz">Wariant 1</span><h3>Ekonomiczny</h3>
+        <ul><li>fronty laminowane</li><li>blat laminowany</li><li>podstawowe wyposażenie</li><li>rozwiązania ukierunkowane na ograniczenie kosztów</li></ul>
+      </article>
+      <article class="karta wariant srodek rise">
+        <span class="poz">Wariant 2</span><h3>Standard</h3>
+        <ul><li>fronty MDF lakierowane</li><li>rozbudowane wyposażenie</li><li>wyższa klasa okuć</li><li>równowaga pomiędzy estetyką i budżetem</li></ul>
+      </article>
+      <article class="karta wariant rise">
+        <span class="poz">Wariant 3</span><h3>Premium</h3>
+        <ul><li>fronty fornirowane lub indywidualne</li><li>blat kamienny</li><li>zaawansowane systemy wyposażenia</li><li>indywidualne rozwiązania konstrukcyjne</li></ul>
+      </article>
+    </div>
+    <p class="budzet-nota rise"><b>Przykładowe warianty, nie pakiety ani cennik.</b> Zakres i koszt realizacji zależą od wymiarów, materiałów, wyposażenia oraz technologii wybranego wykonawcy. Kalkulacja koncepcyjna ma charakter orientacyjny.</p>
+    <p class="sekcja-cta rise"><a class="btn btn-main" href="#kontakt" data-ev="designer_consultation_click">Chcę sprawdzić budżet mojego projektu</a></p>
+  </div>
+</section>
+
+<!-- ===== 5. OD WIZUALIZACJI DO MEBLI ===== -->
+<section id="proces">
+  <div class="wrap">
+    <div class="sek-naglowek rise">
+      <span class="etyk">Jak wygląda współpraca</span>
+      <div class="wymiar lewa"><span>Pięć etapów</span></div>
+      <h2>Od wizualizacji do gotowych mebli</h2>
+    </div>
+    <ol class="kroki kroki-5 rise">
+      <li class="krok"><b>01</b><h3>Przesyłasz projekt</h3><p>Wizualizacja, szkic, rzut pomieszczenia, wymiary i założenia materiałowe.</p></li>
+      <li class="krok"><b>02</b><h3>Analizuję rozwiązania</h3><p>Sprawdzam konstrukcję, funkcjonalność, materiały, okucia i możliwości wykonania.</p></li>
+      <li class="krok"><b>03</b><h3>Otrzymujesz kalkulację i rekomendacje</h3><p>Przygotowuję uzgodniony zakres opracowania, orientacyjną wycenę i propozycje rozwiązań.</p></li>
+      <li class="krok"><b>04</b><h3>Zatwierdzacie projekt</h3><p>Projektant i inwestor wybierają odpowiedni wariant, a wykonawca potwierdza wymagane założenia techniczne.</p></li>
+      <li class="krok"><b>05</b><h3>Przygotowanie dokumentacji</h3><p>W zależności od uzgodnionego zakresu powstaje dokumentacja dla wykonawcy lub, po zatwierdzonym pomiarze i uzgodnieniu technologii, dokumentacja produkcyjna.</p></li>
+    </ol>
+    <p class="uwaga rise"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.1"/></svg>
+      <span><b>Sama wizualizacja nie wystarcza do bezpiecznej dokumentacji produkcyjnej.</b> Do produkcji potrzebny jest zatwierdzony pomiar i uzgodniona technologia wykonawcy.</span></p>
+
+    <div class="om rise" id="przyklad" style="margin-top:44px">
       <div class="om-siatka pr-siatka">
         <a href="realizacje/kuchnia-klasyka-render-01.jpg" data-caption="Wizualizacja: słupki do sufitu i półwysep z marmurowym blatem"><img src="realizacje/kuchnia-klasyka-render-01-mini.jpg" alt="Wizualizacja białej kuchni w stylu nowoczesnej klasyki" width="800" height="600" loading="lazy" decoding="async"></a>
         <a class="rys" href="realizacje/kuchnia-klasyka-rys-02.jpg" data-caption="Rysunek: ściana z szafkami wiszącymi, witrynami i słupkami — fronty z wymiarami"><img src="realizacje/kuchnia-klasyka-rys-02-mini.jpg" alt="Rysunek techniczny ściany kuchni z wymiarami frontów" width="800" height="600" loading="lazy" decoding="async"></a>
         <a class="rys" href="realizacje/kuchnia-klasyka-rys-05.jpg" data-caption="Rysunek: półwysep — szuflady, korpusy, blat"><img src="realizacje/kuchnia-klasyka-rys-05-mini.jpg" alt="Rysunek techniczny półwyspu z wymiarami" width="800" height="600" loading="lazy" decoding="async"></a>
         <a href="realizacje/kuchnia-klasyka-montaz-01.jpg" data-caption="Po montażu: ciąg pod oknem i półwysep"><img src="realizacje/kuchnia-klasyka-montaz-01-mini.jpg" alt="Zdjęcie kuchni po montażu" width="800" height="600" loading="lazy" decoding="async"></a>
       </div>
+      <p class="pr-nota" style="margin-top:14px">Jedna kuchnia: wizualizacja, rysunki wykonawcze i zdjęcie po montażu. Realizacja stolarni K&amp;B; kliknij, żeby powiększyć. <a href="realizacje.html">Zobacz wszystkie realizacje →</a></p>
     </div>
-    <p class="real-wiecej rise"><a class="btn btn-ghost" href="realizacje.html">Zobacz wszystkie realizacje →</a></p>
   </div>
 </section>
 
+<!-- ===== 6. WHITE LABEL ===== -->
+<section class="wl" id="marka">
+  <div class="wrap">
+    <div class="rise">
+      <span class="etyk">Współpraca pod marką pracowni</span>
+      <h2>Twój projekt. Twoja marka. Moje zaplecze techniczne.</h2>
+      <p class="wl-lead">Możesz rozszerzyć ofertę swojej pracowni o profesjonalne opracowania meblowe bez konieczności zatrudniania własnego technologa.</p>
+    </div>
+    <ul class="wl-lista rise">
+      <li>dokumentacja z logo pracowni</li>
+      <li>możliwość przygotowania opracowań bez cen</li>
+      <li>zachowanie poufności projektu</li>
+      <li>brak kontaktu z inwestorem bez zgody projektanta</li>
+      <li>możliwość podpisania NDA</li>
+      <li>możliwość współpracy z dotychczasowym stolarzem</li>
+      <li>swoboda ustalania własnych warunków handlowych</li>
+      <li>możliwość stałego wsparcia technologicznego</li>
+    </ul>
+    <p class="wl-kontrola rise">Relacja z inwestorem zostaje po Twojej stronie — i Ty decydujesz, kto wykona meble.</p>
+  </div>
+</section>
+
+<!-- ===== 7. MODELE WSPÓŁPRACY ===== -->
+<section id="modele">
+  <div class="wrap">
+    <div class="sek-naglowek rise">
+      <span class="etyk">Modele współpracy</span>
+      <h2>Współpraca dopasowana do Twojej pracowni</h2>
+    </div>
+    <div class="modele">
+      <article class="karta model rise"><span class="nr">Model 1</span><h3>Pojedynczy projekt</h3><p>Dla projektantów potrzebujących konsultacji, kalkulacji lub dokumentacji do konkretnej inwestycji.</p></article>
+      <article class="karta model rise"><span class="nr">Model 2</span><h3>Stałe zaplecze technologiczne</h3><p>Dla pracowni regularnie projektujących zabudowy meblowe, które chcą uporządkować proces przygotowania dokumentacji i mieć stałe wsparcie techniczne.</p></article>
+      <article class="karta model rise"><span class="nr">Model 3</span><h3>Współpraca z Twoim wykonawcą</h3><p>Dla projektantów posiadających własną, sprawdzoną stolarnię, która potrzebuje wsparcia w wycenach, dokumentacji i przygotowaniu produkcji.</p></article>
+    </div>
+    <p class="sekcja-cta rise"><a class="btn btn-main" href="#kontakt" data-ev="designer_partnership_click">Porozmawiajmy o współpracy</a></p>
+  </div>
+</section>
+
+<!-- ===== 8. INDYWIDUALNA WYCENA ===== -->
+<section class="wycena" id="wycena">
+  <div class="wrap">
+    <div class="rise">
+      <span class="etyk">Wycena dla projektantów</span>
+      <h2>Zakres, cena i termin — przed rozpoczęciem pracy</h2>
+      <p>Każdy projekt ma inny zakres i poziom szczegółowości. Prześlij wizualizację, rzut lub szkic wraz z informacją, jakiego wsparcia potrzebujesz. Przed rozpoczęciem pracy poznasz cenę i termin realizacji.</p>
+    </div>
+    <p class="rise"><a class="btn btn-main" href="#kontakt" data-ev="designer_cta_click">Wyceń opracowanie projektu</a></p>
+  </div>
+</section>
+
+<!-- ===== 9. FAQ ===== -->
 <section id="pytania">
   <div class="wrap">
     <div class="sek-naglowek rise">
       <span class="etyk">Zanim zapytasz</span>
-      <h2>Pytania projektantów i architektów</h2>
+      <h2>Pytania projektantów i architektów wnętrz</h2>
     </div>
     <div class="faq faq-zw">
-      <details class="karta faq-d rise"><summary>„Czy podasz mojemu klientowi cenę mebli?”</summary><p>Nie. Cenę mebli podaje stolarnia, która je wykona. Moja dokumentacja pozwala jej policzyć ją szybko i bez dopytywania.</p></details>
-      <details class="karta faq-d rise"><summary>„Czyj jest projekt?”</summary><p>Twój. Pliki są Twoje, nie kontaktuję się z Twoimi klientami i nie pokazuję projektu nikomu bez Twojej zgody. Na życzenie podpisuję umowę o poufności.</p></details>
-      <details class="karta faq-d rise"><summary>„Biorę prowizje od stolarni?”</summary><p>Nie biorę prowizji od stolarni, hurtowni ani producentów. Okucia i materiały dobieram według projektu i budżetu Twojego klienta.</p></details>
-      <details class="karta faq-d rise"><summary>„W jakim formacie wysłać projekt?”</summary><p>PDF, DWG/DXF, SketchUp, wizualizacje, a nawet szkic z wymiarami. Napisz, w czym pracujesz, a dostosuję się.</p></details>
+      <details class="karta faq-d rise"><summary>Czy mogę przesłać samą wizualizację mebli?</summary><p>Tak, to dobry punkt wyjścia do konsultacji i wyceny koncepcyjnej. Im więcej wymiarów i założeń materiałowych dołączysz (rzut, widoki ścian, wybrane fronty i blaty), tym dokładniejsza będzie kalkulacja. Sama wizualizacja nie wystarcza jednak do przygotowania bezpiecznej dokumentacji produkcyjnej.</p></details>
+      <details class="karta faq-d rise"><summary>Czy można oszacować koszt zabudowy przed pomiarem?</summary><p>Tak, ale jest to wycena orientacyjna, oparta na projekcie, wymiarach i przyjętych założeniach. Pomaga porównać warianty i przygotować rozmowę z inwestorem. Wymiary ostateczne wynikają z pomiaru na miejscu.</p></details>
+      <details class="karta faq-d rise"><summary>Czy sprawdzisz, czy mój projekt jest możliwy do wykonania?</summary><p>Tak. W ramach konsultacji technologicznej sprawdzam konstrukcję, montaż, funkcjonalność, materiały i okucia, a wnioski i propozycje zmian przekazuję Tobie do decyzji. Ostateczne założenia potwierdza wykonawca.</p></details>
+      <details class="karta faq-d rise"><summary>Czy możesz zaproponować tańsze rozwiązania materiałowe?</summary><p>Tak. W ramach optymalizacji kosztów proponuję alternatywne materiały, okucia i rozwiązania konstrukcyjne, z uwzględnieniem założeń estetycznych projektu. Decyzję o wyborze podejmujecie Ty i inwestor. Nie obiecuję konkretnych oszczędności — zależą od projektu.</p></details>
+      <details class="karta faq-d rise"><summary>Czy mogę współpracować ze swoim stolarzem?</summary><p>Tak. Wykonawcę wybierasz Ty. Mogę przygotować dokumentację dla Twojej stolarni albo wspierać ją w wycenach i przygotowaniu produkcji. Nie narzucam własnych wykonawców.</p></details>
+      <details class="karta faq-d rise"><summary>Czy dokumentacja może zawierać logo mojej pracowni?</summary><p>Tak. Opracowania przygotowuję pod marką pracowni, na życzenie także bez cen.</p></details>
+      <details class="karta faq-d rise"><summary>Czy kontaktujesz się bezpośrednio z moim inwestorem?</summary><p>Nie, chyba że wyrazisz na to zgodę. Relacja z inwestorem pozostaje po Twojej stronie. Na życzenie podpisuję umowę o poufności (NDA).</p></details>
+      <details class="karta faq-d rise"><summary>Czy mogę zamówić dokumentację całego mieszkania?</summary><p>Tak. Możesz zamówić pojedynczą usługę albo kompleksowe opracowanie zabudów całego mieszkania lub domu. Zakres, cenę i termin ustalamy przed rozpoczęciem pracy.</p></details>
+      <details class="karta faq-d rise"><summary>Czy możliwa jest stała współpraca z pracownią?</summary><p>Tak. Dla pracowni regularnie projektujących zabudowy meblowe możliwe jest stałe wsparcie technologiczne. Warunki takiej współpracy ustalamy indywidualnie, po rozmowie o Twoich potrzebach.</p></details>
+      <details class="karta faq-d rise"><summary>Co należy przesłać do przygotowania wyceny?</summary><p>Wizualizację, szkic lub rzut pomieszczenia, wymiary, założenia materiałowe (fronty, blaty, wyposażenie) oraz informację, jakiego wsparcia potrzebujesz. Prześlij PDF, szkic lub wizualizację z wymiarami. Jeśli masz plik roboczy, podaj program i wersję.</p></details>
+      <details class="karta faq-d rise"><summary>Czym różni się wycena orientacyjna od dokumentacji produkcyjnej?</summary><p>Wycena orientacyjna powstaje z projektu i przyjętych założeń, służy do rozmowy z inwestorem i nie jest wiążącą ofertą wykonawcy. Dokumentacja produkcyjna (formatki, okucia, rozpis) powstaje dopiero po zatwierdzonym pomiarze i uzgodnieniu technologii z wykonawcą.</p></details>
+      <details class="karta faq-d rise"><summary>Jak rozliczane są zmiany i kolejne warianty projektu?</summary><p>Zakres i liczbę poprawek ustalamy przed rozpoczęciem pracy. Zmiany wykraczające poza uzgodniony zakres oraz dodatkowe warianty wyceniam przed ich rozpoczęciem, tak żebyś znał cenę i termin zawczasu.</p></details>
     </div>
   </div>
 </section>
 
+<!-- ===== 10. KONTAKT ===== -->
 <section class="pilot" id="kontakt">
   <div class="wrap">
     <div class="rise">
       <span class="etyk">Kontakt</span>
       <h2>Prześlij projekt — <em>cenę i termin poznasz, zanim cokolwiek zlecisz.</em></h2>
       <p>Najszybciej na WhatsAppie: kilka plików i parę słów o tym, czego potrzebujesz. Odpiszę, czy i na kiedy przygotuję dokumentację.</p>
-      <a class="btn btn-main" href="https://wa.me/48510864253?text=Dzie%C5%84%20dobry%2C%20jestem%20projektantem%2Farchitektem%20i%20chc%C4%99%20zapyta%C4%87%20o%20wsp%C3%B3%C5%82prac%C4%99." target="_blank" rel="noopener">Napisz na WhatsApp</a>
+      <a class="btn btn-main" href="https://wa.me/48510864253?text=Dzie%C5%84%20dobry%2C%20jestem%20projektantem%2Farchitektem%20i%20chc%C4%99%20zapyta%C4%87%20o%20wsp%C3%B3%C5%82prac%C4%99." target="_blank" rel="noopener" data-ev="designer_cta_click">Napisz na WhatsApp</a>
+      <a class="btn btn-ghost btn-przygotuj" href="#kform" data-ev="designer_consultation_click">Przygotuj wiadomość</a>
     </div>
     <ol class="rise">
       <li><b>WhatsApp i telefon</b><span><a href="tel:+48510864253">510 864 253</a> · Krzysztof</span></li>
       <li><b>E-mail</b><span><a href="mailto:kontakt@wyceniarz.pl?subject=Wsp%C3%B3%C5%82praca%20%E2%80%93%20projekt%20techniczny%20mebli">kontakt@wyceniarz.pl</a></span></li>
-      <li><b>Co wysłać</b><span>Projekt w dowolnym formacie, termin i to, czego potrzebujesz: projekt techniczny, zestawienie, wizualizacja.</span></li>
+      <li><b>Co wysłać</b><span>PDF, szkic lub wizualizację z wymiarami, oczekiwany termin i to, czego potrzebujesz. Jeśli masz plik roboczy, podaj program i wersję.</span></li>
     </ol>
+  </div>
+  <div class="wrap" style="display:block;padding-top:0">
+    <form class="karta kform" id="kform" data-rola="Projektant / architekt wnętrz" novalidate onsubmit="return false">
+      <h3>Napisz, czego potrzebujesz</h3>
+      <div>
+        <label for="k-rola">Kim jesteś?</label>
+        <select id="k-rola" name="rola" autocomplete="off">
+          <option>Stolarz / producent mebli</option>
+          <option>Projektant / architekt wnętrz</option>
+          <option>Monter</option>
+          <option>Przedstawiciel firmy wykończeniowej</option>
+          <option>Przedstawiciel hurtowni</option>
+          <option>Majsterkowicz / klient indywidualny</option>
+          <option>Inne</option>
+        </select>
+      </div>
+      <fieldset id="k-uslugi">
+        <legend>Czego potrzebujesz? <span class="opc">(opcjonalnie, można wybrać kilka)</span></legend>
+        <div class="uslugi-wybor">
+          <label><input type="checkbox" name="usluga" value="konsultacja technologiczna"> Konsultacja technologiczna</label>
+          <label><input type="checkbox" name="usluga" value="sprawdzenie wykonalności projektu"> Sprawdzenie wykonalności projektu</label>
+          <label><input type="checkbox" name="usluga" value="wycena zabudowy"> Wycena zabudowy</label>
+          <label><input type="checkbox" name="usluga" value="optymalizacja kosztów"> Optymalizacja kosztów</label>
+          <label><input type="checkbox" name="usluga" value="dokumentacja techniczna"> Dokumentacja techniczna</label>
+          <label><input type="checkbox" name="usluga" value="przygotowanie produkcji"> Przygotowanie produkcji</label>
+          <label><input type="checkbox" name="usluga" value="stała współpraca"> Stała współpraca</label>
+          <label><input type="checkbox" name="usluga" value="inne"> Inne</label>
+        </div>
+      </fieldset>
+      <div>
+        <label for="k-imie">Imię lub nazwa pracowni <span class="opc">(opcjonalnie)</span></label>
+        <input type="text" id="k-imie" name="imie" autocomplete="organization">
+      </div>
+      <div>
+        <label for="k-opis">Kilka słów o projekcie <span class="opc">(opcjonalnie)</span></label>
+        <textarea id="k-opis" name="opis" placeholder="Np. zabudowa kuchni i garderoba, mieszkanie 68 m², wizualizacje w PDF"></textarea>
+      </div>
+      <p class="k-blad" id="k-blad" role="alert"></p>
+      <div class="przyciski">
+        <button class="btn btn-main" type="button" id="wa">Wyślij przez WhatsApp</button>
+        <button class="btn btn-ghost" type="button" id="mail">Wyślij e-mailem</button>
+      </div>
+      <p class="k-nota">Formularz przygotowuje wiadomość i otwiera WhatsApp albo pocztę — nic nie jest zapisywane na tej stronie. Załączniki dodajesz już w WhatsAppie lub w poczcie, po otwarciu wiadomości.</p>
+    </form>
   </div>
 </section>
 
@@ -873,9 +1020,8 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
         <span><b>Wyceniarz<i>.</i></b><small>Zaplecze stolarni</small></span>
       </a>
       <nav aria-label="Menu w stopce">
-        <a href="./#dla-kogo">Dla kogo</a><a href="./#pakiet">Co dostajesz</a><a href="./#jak">Jak to działa</a>
-        <a href="realizacje.html">Realizacje</a><a href="./#cennik">Cennik</a><a href="./#pytania">Pytania</a><a href="./#kontakt">Kontakt</a>
-        <a href="majsterkowicze.html">Dla majsterkowiczów</a><a href="projektanci.html">Dla projektantów</a>
+        <a href="./#pakiet">Oferta</a><a href="./#dla-kogo">Dla stolarni</a><a href="projektanci.html" aria-current="page">Dla projektantów</a><a href="monterzy.html">Dla monterów</a><a href="./#firmy">Dla firm i partnerów</a><a href="majsterkowicze.html">Dla majsterkowiczów</a>
+        <a href="#proces">Jak to działa</a><a href="realizacje.html">Realizacje</a><a href="#wycena">Wycena</a><a href="#pytania">FAQ</a><a href="#kontakt">Kontakt</a>
       </nav>
     </div>
     <div class="dol">
@@ -886,8 +1032,8 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
 </footer>
 
 <div class="pasek" id="pasek">
-  <a class="btn btn-main" href="https://wa.me/48510864253?text=Dzie%C5%84%20dobry%2C%20jestem%20projektantem%2Farchitektem%20i%20chc%C4%99%20zapyta%C4%87%20o%20wsp%C3%B3%C5%82prac%C4%99." target="_blank" rel="noopener">Prześlij projekt</a>
-  <a class="btn btn-ghost" href="#kontakt">Kontakt</a>
+  <a class="btn btn-main" href="#kform" data-ev="designer_consultation_click">Wyślij projekt</a>
+  <a class="btn btn-ghost" href="#zakres">Zakres</a>
 </div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Powiększony obraz" hidden>
@@ -1020,6 +1166,32 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
   }
 })();
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://wyceniarz.pl/projektanci#usluga",
+      "name": "Dokumentacja i wycena mebli dla projektantów i architektów wnętrz",
+      "serviceType": "Zewnętrzny technolog meblowy: konsultacje technologiczne, wycena koncepcyjna zabudów, rysunki techniczne mebli, dokumentacja wykonawcza, przygotowanie mebli do produkcji",
+      "description": "Wsparcie technologiczne dla projektantów wnętrz: weryfikacja wykonalności zabudów meblowych, orientacyjna wycena, optymalizacja kosztów, rysunki techniczne i dokumentacja dla wykonawców pod marką pracowni.",
+      "provider": {"@type": "ProfessionalService", "name": "Wyceniarz. Zaplecze stolarni", "url": "https://wyceniarz.pl/", "telephone": "+48510864253", "email": "kontakt@wyceniarz.pl"},
+      "areaServed": {"@type": "Country", "name": "Polska"},
+      "audience": {"@type": "BusinessAudience", "name": "Projektanci i architekci wnętrz"},
+      "url": "https://wyceniarz.pl/projektanci"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Wyceniarz", "item": "https://wyceniarz.pl/"},
+        {"@type": "ListItem", "position": 2, "name": "Dla projektantów", "item": "https://wyceniarz.pl/projektanci"}
+      ]
+    }
+  ]
+}
+</script>
+<script src="kontakt.js?v=3" defer></script>
 <script data-goatcounter="https://szuwar700.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
