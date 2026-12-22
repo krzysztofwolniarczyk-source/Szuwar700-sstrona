@@ -155,3 +155,26 @@
 .odpowiedzialnosc li{padding-left:18px;position:relative}
 .odpowiedzialnosc li::before{content:"";position:absolute;left:0;top:.7em;width:9px;height:1px;background:var(--wymiar)}
 @media (max-width:900px){.odpowiedzialnosc{grid-template-columns:1fr}}
+
+/* ===== nagłówki pod wyszukiwarkę (22.12.2026): zmiana znaczników bez zmiany wyglądu ===== */
+.faq .faq-d summary h3{display:inline;font:inherit;letter-spacing:inherit;margin:0}
+.gr-karta h3 .nr{display:block;margin-bottom:14px;line-height:1.5}
+.prh h1:has(.etyk){margin-top:0}
+.prh h1 .etyk{display:flex;line-height:1.5;text-wrap:initial;margin-bottom:12px}
+.vs-naglowek h2,.od-naglowek h2,.pw-naglowek h2,.om-naglowek h2{font-size:clamp(1.35rem,2.4vw,1.8rem)}
+.film figcaption h2,.film figcaption h3{font-size:1.25rem;line-height:1.2}
+.om-etap h3{display:flex;align-items:center;gap:10px;font-size:1.1rem}
+.om-etap h3 span{font:700 .7rem var(--mono);letter-spacing:.08em;color:#fff;background:var(--wymiar);padding:4px 8px;border-radius:2px}
+.gal-h{font-size:clamp(1.35rem,2.4vw,1.8rem);margin-top:56px}
+.gal-h + .filtry{margin-top:18px}
+.przyklad-h{font-size:1.2rem;margin-top:34px}
+#przyklad .om-naglowek + .om-siatka{margin-top:18px}
+
+/* tabelki z przykładami (monterzy): pełna kolumna „Szt.”, na telefonie jedna pod drugą */
+.uslugi.tabelki{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:18px}
+.tabelki .karta{padding:18px}
+.tabelki .zest{width:auto;height:auto;padding:0;font-size:.78rem;line-height:1.75}
+.tabelki .zest .h,.tabelki .zest .w{column-gap:10px}
+.tabelki .zest .h span:nth-child(n+2){text-align:right}
+.tabelki .pr-nota{margin:14px 0 0;font-size:.95rem;color:var(--grafit)}
+@media (max-width:760px){.uslugi.tabelki{grid-template-columns:minmax(0,1fr)}}

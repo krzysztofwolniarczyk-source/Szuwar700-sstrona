@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://wyceniarz.pl/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -22,7 +22,7 @@
     <video:video>
       <video:thumbnail_loc>https://wyceniarz.pl/lot-kuchnia-poster.jpg</video:thumbnail_loc>
       <video:title>Kuchnia z wyspą — lot kamery po projekcie mebli na wymiar</video:title>
-      <video:description>Przelot kamery po modelu kuchni na wymiar, z którego Wyceniarz przygotowało zestawienie formatek i ofertę dla stolarni.</video:description>
+      <video:description>Przelot kamery po modelu kuchni na wymiar, z którego Wyceniarz przygotował zestawienie formatek i ofertę dla stolarni.</video:description>
       <video:content_loc>https://wyceniarz.pl/lot-kuchnia.mp4</video:content_loc>
       <video:duration>30</video:duration>
       <video:publication_date>2026-10-28</video:publication_date>
@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://wyceniarz.pl/majsterkowicze</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -41,19 +41,19 @@
   </url>
   <url>
     <loc>https://wyceniarz.pl/realizacje</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://wyceniarz.pl/projektanci</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://wyceniarz.pl/monterzy</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
