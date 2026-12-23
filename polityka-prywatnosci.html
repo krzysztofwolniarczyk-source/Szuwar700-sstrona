@@ -184,7 +184,7 @@ footer a{color:inherit}
 <p>Krzysztof Wolniarczyk (Wyceniarz. Zaplecze stolarni). Kontakt w sprawach danych osobowych: kontakt@wyceniarz.pl, tel. 510 864 253.</p>
 <h2>Jakie dane zbieramy</h2>
 <p>Strona nie używa plików cookies i nie śledzi odwiedzających. Czcionki są wczytywane z tego samego serwera, bez usług zewnętrznych.</p>
-<p>Formularze „Lista na start” i „Zasady budowy mebli” działają tylko w Twojej przeglądarce: wpisane odpowiedzi zapisują się w pamięci przeglądarki na Twoim urządzeniu i nie są nigdzie wysyłane, dopóki sam ich nie wyślesz przez WhatsApp albo e-mail.</p>
+<p>Formularz zlecenia działa tylko w Twojej przeglądarce: wpisane odpowiedzi zapisują się w pamięci przeglądarki na Twoim urządzeniu i nie są nigdzie wysyłane, dopóki sam ich nie wyślesz przez WhatsApp albo e-mail.</p>
 <p>Gdy piszesz, dzwonisz albo wysyłasz wiadomość przez WhatsApp, przetwarzamy dane, które sam podajesz: imię i nazwisko, nazwę firmy, telefon, adres e-mail i treść zapytania. Robimy to, żeby odpowiedzieć i przygotować wycenę (art. 6 ust. 1 lit. b RODO), a po zawarciu umowy także w celach rozliczeniowych wymaganych przez prawo (art. 6 ust. 1 lit. c RODO).</p>
 <h2>Statystyki odwiedzin</h2>
 <p>Do liczenia odwiedzin używamy narzędzia GoatCounter (goatcounter.com). Zapisuje ono, które podstrony są oglądane, skąd przyszło wejście (np. adres strony odsyłającej albo oznaczenie linku z ulotki), rodzaj przeglądarki i systemu, rozmiar ekranu oraz przybliżony kraj i region (np. województwo), ustalone na podstawie adresu IP, którego narzędzie nie zapisuje. Zlicza też kliknięcia w przyciski kontaktu, formularze i pliki do pobrania: samą liczbę kliknięć, bez informacji o tym, kto kliknął. Nie używa plików cookies, nie tworzy profili odwiedzających i nie służy do rozpoznawania konkretnych osób. Robimy to, żeby wiedzieć, które treści i kanały działają (art. 6 ust. 1 lit. f RODO). Możesz zablokować liczenie, np. wtyczką blokującą skrypty.</p>
@@ -214,7 +214,7 @@ footer a{color:inherit}
     if (h.indexOf("wa.me/") > -1) return "whatsapp";
     if (h.indexOf("tel:") === 0) return "telefon";
     if (h.indexOf("mailto:") === 0) return "mail";
-    if ((m = /formularz-(start|zasady)/.exec(h))) return "formularz-" + m[1];
+    if ((m = /formularz-(zlecenie)/.exec(h))) return "formularz-" + m[1];
     if ((m = /pliki\/wyceniarz-([a-z-]+)\.(pdf|docx)/.exec(h))) return "plik-" + m[1] + "-" + m[2];
     return "";
   }

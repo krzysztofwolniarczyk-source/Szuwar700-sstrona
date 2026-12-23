@@ -10,8 +10,8 @@ bez zależności zewnętrznych (czcionki z własnego serwera) i bez procesu budo
 index.html              strona główna (treść, style, skrypty)
 realizacje.html         pełna galeria, film i historie realizacji K&B
 majsterkowicze.html     oferta dla osób robiących meble samodzielnie
-formularz-start.html    lista na start współpracy — do wypełnienia w telefonie
-formularz-zasady.html   zasady budowy mebli — do wypełnienia w telefonie
+formularz-zlecenie.html formularz zlecenia ze wzorem szkicu i zdjęć — do wypełnienia w telefonie (plik generowany)
+formularz-start.html, formularz-zasady.html   przekierowania ze starych adresów na formularz zlecenia
 regulamin.html, polityka-prywatnosci.html
 logo/                   logo Wyceniarza (SVG: czarne, brązowe, białe, na drewnie),
                         favicon-32.png, apple-touch-icon.png
@@ -21,7 +21,7 @@ lot-kuchnia-poster.jpg  klatka startowa filmu
 kartka.jpg              odręczna wycena do bloku „Kartka vs pakiet”
 realizacje/             zdjęcia i rysunki realizacji (pełne + -mini)
 rendery/                15 renderów i rysunków z realizacji
-pliki/                  do pobrania: oferta PDF, lista na start i zasady (PDF z polami + Word)
+pliki/                  do pobrania: oferta i cennik (PDF)
 fonty/                  Lora, Lato, IBM Plex Mono (woff2, latin + latin-ext)
 ```
 

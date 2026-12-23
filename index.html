@@ -541,12 +541,12 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
 .kk strong a{color:inherit;text-decoration:none;word-break:break-all}
 .kk strong a[href^="mailto"]{font-size:1.05rem}
 .pobierz-h{margin-top:40px;font-size:1.25rem}
-.pobierz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.pobierz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
 .plik-wyroz{border-color:var(--wymiar)!important;box-shadow:inset 3px 0 0 var(--wymiar)}
 .plik-wersje{display:flex!important;flex-wrap:wrap;gap:8px 22px;margin-top:12px}
 .plik-wersje a{color:var(--wymiar);font-weight:700}
 .plik-wersje a.plik-online{flex-basis:100%;background:var(--wymiar);color:#fff;padding:10px 14px;border-radius:var(--r);text-align:center}
-.plik{display:grid;gap:6px;text-decoration:none;color:inherit;transition:border-color .2s,box-shadow .2s}
+.plik{display:grid;align-content:start;gap:6px;text-decoration:none;color:inherit;transition:border-color .2s,box-shadow .2s}
 .plik:hover{border-color:var(--wymiar);box-shadow:0 8px 24px rgba(0,0,0,.06)}
 .plik strong{font-family:var(--disp);font-size:1.15rem;font-weight:700}
 .plik>span:last-child,.plik>span.plik-opis{font-size:.92rem;color:var(--grafit)}
@@ -1095,7 +1095,7 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
         <thead><tr><th>Usługa</th><th>Cena</th><th>Uwagi</th></tr></thead>
         <tbody>
           <tr class="pilot"><td>Pierwsza usługa</td><td class="cena">10% taniej</td><td class="uw">rabat od ceny z cennika, raz, na start współpracy</td></tr>
-          <tr><td>Start: spisanie zasad Twojego warsztatu</td><td class="cena">0 zł</td><td class="uw">20–30 minut rozmowy albo formularz do wypełnienia</td></tr>
+          <tr><td>Start: spisanie zasad Twojego warsztatu</td><td class="cena">0 zł</td><td class="uw">20–30 minut rozmowy</td></tr>
           <tr><td>Rysunek + zestawienie + oferta: pojedynczy mebel albo zestaw do 6 szafek</td><td class="cena">od 120 zł</td><td class="uw">etap wstępny i wykonawczy, rozpis i pliki z rozkroju do hurtowni w cenie · także dla majsterkowiczów</td></tr>
           <tr><td>Rysunek + zestawienie + oferta: kuchnia albo zabudowa</td><td class="cena">180–250 zł</td><td class="uw">zależnie od liczby szafek, oba etapy w cenie</td></tr>
           <tr><td>Ekspres: wycena wstępna gwarantowana na następny dzień roboczy</td><td class="cena">+50 zł</td><td class="uw">w abonamencie w cenie</td></tr>
@@ -1105,7 +1105,7 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
       </table>
     </div>
     <p class="cennik-nota rise"><b>Abonament</b> to 1 200 zł za 10 wycen, czyli 120 zł za wycenę przy pełnym wykorzystaniu; ekspres jest w cenie, a kolejne wyceny kosztują po 100 zł. Ma sens, gdy zapytań jest kilka tygodniowo — przy mniejszej liczbie wygodniej płacić za sztukę.</p>
-    <p class="cennik-nota rise">Rysunek, zestawienie, ofertę i rozpis dostajesz w PDF; na życzenie zestawienie i wycenę także jako edytowalny plik XML — wtedy ceny wpisujesz sam, bez podawania mi cennika. Pliki są Twoje i zostają u Ciebie także po zakończeniu współpracy. Oferta, cennik, zasady budowy mebli i lista na start współpracy (do wypełnienia) są <a href="#pobierz">do pobrania</a> niżej.</p>
+    <p class="cennik-nota rise">Rysunek, zestawienie, ofertę i rozpis dostajesz w PDF; na życzenie zestawienie i wycenę także jako edytowalny plik XML — wtedy ceny wpisujesz sam, bez podawania mi cennika. Pliki są Twoje i zostają u Ciebie także po zakończeniu współpracy. Ofertę, cennik i formularz zlecenia znajdziesz <a href="#pobierz">niżej</a>.</p>
     <p class="cennik-nota rise"><b>Projektanci i architekci wnętrz:</b> każdy projekt ma inny zakres i poziom szczegółowości, dlatego usługi dla projektantów wyceniam indywidualnie. Prześlij wizualizację, rzut lub szkic wraz z informacją, jakiego wsparcia potrzebujesz. Przed rozpoczęciem pracy poznasz cenę i termin realizacji. <a class="btn btn-ghost" style="margin-left:6px" href="projektanci.html#wycena" data-ev="designer_cta_click">Wyceń opracowanie projektu</a></p>
     <p class="cennik-nota rise">Masz już zapytanie od klienta? <a href="https://wa.me/48510864253?text=Dzie%C5%84%20dobry%2C%20wysy%C5%82am%20szkic%20do%20wyceny." target="_blank" rel="noopener">Wyślij je na WhatsApp</a>. Pierwszą usługę liczę 10% taniej.</p>
     <p class="cennik-nota rise"><b>Jak liczę szafki:</b> jeden moduł to jedna szafka. Słupek z piekarnikiem, moduł szafy w zabudowie, szafka narożna: każdy liczę jako jedną szafkę, niezależnie od liczby frontów.</p>
@@ -1253,26 +1253,20 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
       <p class="k-nota">Formularz przygotowuje wiadomość i otwiera WhatsApp albo pocztę — nic nie jest zapisywane na tej stronie. Załączniki dodajesz już w WhatsAppie lub w poczcie, po otwarciu wiadomości.</p>
     </form>
 
-    <h3 class="pobierz-h rise" id="pobierz">Po pierwszym zapytaniu: lista na start, zasady budowy mebli i oferta do pobrania</h3>
-    <p class="pobierz-nota rise">Na początek wystarczy wiadomość na WhatsAppie. Formularze wypełniasz raz, kiedy pierwsze zapytanie jest już u mnie.</p>
+    <h3 class="pobierz-h rise" id="pobierz">Formularz zlecenia i oferta do pobrania</h3>
+    <p class="pobierz-nota rise">Na początek wystarczy wiadomość na WhatsAppie. Formularz przydaje się, kiedy chcesz od razu przysłać komplet danych do projektu.</p>
     <div class="pobierz rise">
       <div class="karta plik plik-wyroz">
-        <span class="etyk">Do wypełnienia · 2 strony</span>
-        <strong>Lista na start współpracy</strong>
-        <span class="plik-opis">Czego potrzebuję od stolarni: dane, logo, hurtownia, ceny i Twoje liczby. Wypełniasz i odsyłasz na WhatsApp lub mailem.</span>
-        <span class="plik-wersje"><a class="plik-online" href="formularz-start.html">Wypełnij w telefonie →</a><a href="pliki/wyceniarz-lista-startowa.docx?v=2" download>Word →</a><a href="pliki/wyceniarz-lista-startowa.pdf?v=2" target="_blank" rel="noopener" download>PDF →</a></span>
+        <span class="etyk">Do wypełnienia · 30 pól</span>
+        <strong>Formularz zlecenia</strong>
+        <span class="plik-opis">Co przysłać do wyceny i projektu: wymiary, instalacje, sprzęt, dekory i termin. Przy każdym polu jest przykład, a obok wzór szkicu i zdjęć. Wypełniasz w telefonie i wysyłasz na WhatsApp albo mailem.</span>
+        <span class="plik-wersje"><a class="plik-online" href="formularz-zlecenie.html#karta">Wypełnij formularz →</a><a href="formularz-zlecenie.html">Zobacz wzór szkicu i zdjęć →</a></span>
       </div>
       <div class="karta plik">
         <span class="etyk">PDF · 2 strony i 1 strona</span>
         <strong>Oferta i cennik</strong>
         <span class="plik-opis">Oferta: zakres, cennik i jak zacząć. Cennik: sama tabela na jedną stronę — do wydruku albo przesłania wspólnikowi.</span>
         <span class="plik-wersje"><a href="pliki/wyceniarz-oferta-dla-stolarni.pdf?v=2" target="_blank" rel="noopener" download>Oferta, 2 str. →</a><a href="pliki/wyceniarz-cennik.pdf?v=1" target="_blank" rel="noopener" download>Cennik, 1 str. →</a></span>
-      </div>
-      <div class="karta plik">
-        <span class="etyk">Do wypełnienia · 31 pytań</span>
-        <strong>Zasady budowy mebli</strong>
-        <span class="plik-opis">Jak budujesz korpusy, fronty, okleiny i okucia w Twoim warsztacie. Wypełniasz raz, na starcie, i odsyłasz.</span>
-        <span class="plik-wersje"><a class="plik-online" href="formularz-zasady.html">Wypełnij w telefonie →</a><a href="pliki/wyceniarz-zasady-budowy-mebli.docx?v=2" download>Word →</a><a href="pliki/wyceniarz-zasady-budowy-mebli.pdf?v=2" target="_blank" rel="noopener" download>PDF →</a></span>
       </div>
     </div>
   </div>
@@ -1459,7 +1453,7 @@ table.cennik{width:100%;border-collapse:collapse;min-width:640px}
     if (h.indexOf("wa.me/") > -1) return "whatsapp";
     if (h.indexOf("tel:") === 0) return "telefon";
     if (h.indexOf("mailto:") === 0) return "mail";
-    if ((m = /formularz-(start|zasady)/.exec(h))) return "formularz-" + m[1];
+    if ((m = /formularz-(zlecenie)/.exec(h))) return "formularz-" + m[1];
     if ((m = /pliki\/wyceniarz-([a-z-]+)\.(pdf|docx)/.exec(h))) return "plik-" + m[1] + "-" + m[2];
     return "";
   }

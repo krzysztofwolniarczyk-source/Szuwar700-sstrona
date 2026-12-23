@@ -234,7 +234,7 @@ footer a{color:inherit}
     if (h.indexOf("wa.me/") > -1) return "whatsapp";
     if (h.indexOf("tel:") === 0) return "telefon";
     if (h.indexOf("mailto:") === 0) return "mail";
-    if ((m = /formularz-(start|zasady)/.exec(h))) return "formularz-" + m[1];
+    if ((m = /formularz-(zlecenie)/.exec(h))) return "formularz-" + m[1];
     if ((m = /pliki\/wyceniarz-([a-z-]+)\.(pdf|docx)/.exec(h))) return "plik-" + m[1] + "-" + m[2];
     return "";
   }
